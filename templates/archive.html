@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="bg-slate-950 text-white py-12 border-b border-slate-800">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">{{ site.archive[lang].title }}</h1>
+    <p class="text-slate-300 text-sm sm:text-base max-w-3xl">{{ site.archive[lang].subtitle }}</p>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+  <!-- Search & Filter Controls -->
+  <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 mb-8 shadow-sm flex flex-col md:flex-row gap-4 items-stretch md:items-center justify-between">
+    <div class="relative flex-1">
+      <input id="archive-search" type="search"
+             placeholder="{{ site.archive[lang].search_placeholder }}"
+             class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-python-blue focus:border-transparent" />
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <button type="button" data-filter="all"
+              class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 bg-slate-900 text-white transition">
+        {{ site.archive[lang].filter_all }}
+      </button>
+      <button type="button" data-filter="tracks"
+              class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition">
+        {{ site.archive[lang].filter_tracks }}
+      </button>
+      <span class="text-xs font-bold text-slate-500 px-2">
+        <span id="archive-count">{{ all_sessions|length }}</span> {{ site.archive[lang].count_label }}
+      </span>
+    </div>
+  </div>
+
+  <!-- Sessions List -->
+  <div class="space-y-4">
+    {% for s in all_sessions %}
+    {% set speaker_names = s.speakers_en if lang == 'en' and s.speakers_en else s.speakers %}
+    <article data-session-card
+             data-track="{{ s.track }}"
+             data-search="{{ s.display_number[lang] }} {{ s.title[lang] }} {{ s.title.en }} {{ s.venue[lang] }} {{ s.speakers|join(' ') }} {{ s.speakers_en|join(' ') }} {% for sp in s.sponsors %}{{ sp.name[lang] }} {% endfor %}"
+             class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 hover:border-python-blue/60 hover:shadow-sm transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div class="space-y-1.5 flex-1">
+        <div class="flex flex-wrap items-center gap-2.5 text-xs">
+          <span class="px-2.5 py-0.5 rounded-lg bg-slate-900 text-python-gold font-mono font-bold ltr-isolate">
+            #{{ s.display_number[lang] }}
+          </span>
+          <span class="text-slate-500 font-medium">{{ s.date_formatted[lang] }}</span>
+          {% if s.track != 'main' %}
+          <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 font-semibold">{{ s.track_label[lang] }}</span>
+          {% endif %}
+          {% if s.is_upcoming %}
+          <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold">{{ site.hero[lang].next_meetup_label }}</span>
+          {% endif %}
+        </div>
+
+        <h2 class="text-base sm:text-lg font-bold text-slate-900">
+          <a href="{{ lang_root }}sessions/{{ s.number }}.html" class="hover:text-python-blue transition">
+            {{ s.title[lang] }}
+          </a>
+        </h2>
+
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-600">
+          <span>{{ s.venue[lang] }}</span>
+          {% if s.speakers or s.speakers_en %}
+          <span class="text-slate-400">•</span>
+          <span>{{ site.archive[lang].speakers_label }}: <strong class="text-slate-800">{{ speaker_names|join(', ') }}</strong></span>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="flex flex-wrap sm:flex-col items-start sm:items-end gap-2 shrink-0">
+        <div class="flex flex-wrap gap-1.5">
+          {% for sp in s.sponsors %}
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-800">
+            {% if sp.logo %}
+            <img src="{{ root_prefix }}{{ sp.logo }}" alt="{{ sp.name[lang] }}" class="h-4 w-auto object-contain" />
+            {% endif %}
+            <span>{{ sp.name[lang] }}</span>
+          </span>
+          {% endfor %}
+        </div>
+        <a href="{{ lang_root }}sessions/{{ s.number }}.html"
+           class="text-xs font-bold text-python-blue hover:underline">
+          {{ site.hero[lang].view_details }}
+        </a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <div id="archive-empty" class="hidden text-center py-12 text-slate-500 text-sm bg-white rounded-2xl border border-slate-200">
+    {{ site.archive[lang].no_results }}
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ root_prefix }}assets/js/archive.js"></script>
+{% endblock %}

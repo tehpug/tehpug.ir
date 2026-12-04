@@ -1,0 +1,297 @@
+domain: "tehpug.ir"
+sponsor_email: "info@tehpug.ir"
+founded_year_gregorian: 2013
+founded_year_jalali: "۱۳۹۲"
+github_url: "https://github.com/tehpug"
+telegram_channel_url: "https://t.me/tehpug_ir"
+telegram_group_url: "https://t.me/ir_python"
+twitter_url: "https://twitter.com/TehPUG/"
+linkedin_url: "https://www.linkedin.com/company/tehpug"
+mailing_list_url: "https://mail.python.org/mailman/listinfo/tehpug"
+tehlug_list_guide_url: "http://tehlug.org/index.php?page=list"
+
+site_name:
+  fa: "گروه کاربران تهران (تهپاگ)"
+  en: "Tehran Python User Group (TehPUG)"
+
+short_name:
+  fa: "تهپاگ"
+  en: "TehPUG"
+
+brand_subtitle:
+  fa: "گروه کاربران پایتون تهران"
+  en: "Tehran Python User Group"
+
+tagline:
+  fa: "جامعهٔ مستقل مهندسان، پژوهشگران و توسعه‌دهندگان پایتون در تهران از سال ۱۳۹۲"
+  en: "Tehran's independent community of Python engineers, researchers, and builders since 2013"
+
+nav:
+  fa:
+    upcoming: "جلسهٔ آینده"
+    archive: "آرشیو جلسات"
+    events: "رویدادها و اخبار"
+    sponsor: "حمایت از ما"
+    organizers: "برگزارکنندگان"
+    switch_lang: "EN"
+  en:
+    upcoming: "Upcoming"
+    archive: "Archive"
+    events: "Events & News"
+    sponsor: "Become a Sponsor"
+    organizers: "Organizers"
+    switch_lang: "FA"
+
+hero:
+  fa:
+    badge: "بیش از یک دهه هم‌افزایی فنی"
+    title: "گردهمایی تخصصی کاربران و علاقمندان پایتون تهران"
+    subtitle: "ارائه‌های عمیق فنی، تجربه‌های واقعی پروداکشن و شبکه‌سازی با توسعه‌دهندگان پایتون — آزاد و جامعه‌محور؛ بیشتر جلسه‌ها رایگان‌اند و گاهی برای پوشش هزینه‌ها مبلغی اندک دریافت می‌شود."
+    cta_register: "ثبت‌نام در جلسهٔ آینده"
+    cta_archive: "مرور آرشیو جلسات"
+    cta_sponsor: "حمایت از این جلسه"
+    next_meetup_label: "جلسهٔ پیشِ‌رو"
+    no_upcoming_title: "در حال برنامه‌ریزی جلسهٔ بعدی هستیم"
+    no_upcoming_desc: "اگر موضوع فنی برای ارائه دارید یا شرکت شما مایل به میزبانی جلسهٔ بعدی است، با ما در تماس باشید."
+    no_sponsors_yet: "حمایت از این جلسه آزاد است"
+    session_prefix: "جلسهٔ"
+    view_map: "مشاهده در نقشه"
+    view_details: "جزئیات و سرفصل‌ها"
+  en:
+    badge: "Over a Decade of Technical Community"
+    title: "Tehran's Python Engineering & Research Community"
+    subtitle: "Deep technical talks, production war stories, and peer networking with experienced Python developers — open and community-driven. Most meetups are free; occasionally, a small fee helps cover costs."
+    cta_register: "Register for Next Meetup"
+    cta_archive: "Browse Session Archive"
+    cta_sponsor: "Sponsor This Session"
+    next_meetup_label: "Upcoming Meetup"
+    no_upcoming_title: "Next Session Is Being Scheduled"
+    no_upcoming_desc: "Have a technical talk to propose or want your company to host our next meetup? Reach out to the organizing team."
+    no_sponsors_yet: "Sponsorship available for this session"
+    session_prefix: "Session #"
+    view_map: "View on Map"
+    view_details: "Full Details"
+
+stats:
+  fa:
+    sessions_label: "جلسهٔ فنی برگزارشده"
+    years_label: "≈ ۱۳ سال (از ۱۳۹۲)"
+    hosts_label: "شرکت و دانشگاه میزبان"
+    cost_label: "هزینهٔ شرکت"
+    cost_value: "≈ رایگان"
+  en:
+    sessions_label: "Technical Sessions Held"
+    years_label: "≈13 years (since 2013)"
+    hosts_label: "Host Companies & Universities"
+    cost_label: "Attendance Cost"
+    cost_value: "≈ Free"
+
+sponsorship:
+  fa:
+    title: "چرا شرکت‌های پیشرو حامی TehPUG می‌شوند؟"
+    subtitle: "TehPUG محلی است که مهندسان نرم‌افزار، متخصصان داده و مدیران فنی با تجربهٔ عملی گرد هم می‌آیند. حمایت شما مستقیماً به برگزاری جلسات باکیفیت و دسترس‌پذیر برای همه کمک می‌کند."
+    types_title: "مدل‌های حمایت از یک جلسه"
+    types:
+      - title: "میزبان فضا (Venue Host)"
+        desc: "ارائهٔ سالن همایش یا فضای کار با ظرفیت ۴۰ تا ۱۲۰ نفر، پروژکتور و اینترنت پایدار برای ۲.۵ ساعت در عصر پنج‌شنبه یا سه‌شنبه."
+        icon: "building"
+      - title: "حامی پذیرایی (Catering Sponsor)"
+        desc: "تأمین نوشیدنی و میان‌وعده برای شرکت‌کنندگان در زمان استراحت و شبکه‌سازی بین ارائه‌ها."
+        icon: "coffee"
+      - title: "حامی مالی و ضبط (Financial & Recording)"
+        desc: "پوشش هزینه‌های ضبط و تدوین ویدئوهای باکیفیت، زیرساخت یا پشتیبانی فنی برگزاری جلسات."
+        icon: "video"
+    benefits_title: "ارزش افزوده برای شرکت شما"
+    benefits:
+      - "نمایش لوگو، لینک و نقش حمایتی در صفحهٔ اصلی، صفحهٔ جلسه و شبکه‌های اجتماعی TehPUG"
+      - "در جلسه از حامی نام برده می‌شود؛ بسته به سطح حمایت، امکان هماهنگی برای استقرار کانتر یا نصب بنر در فضای بیرون سالن وجود دارد"
+    community_note_title: "فرصت معرفی برای همهٔ شرکت‌کنندگان"
+    community_note: "در بخشی از هر جلسه، همه می‌توانند کوتاه بگویند که در حال جذب نیرو هستند یا دنبال فرصت شغلی می‌گردند. این فرصت عمومی است و به اسپانسرها اختصاص ندارد."
+    cta: "می‌خواهم حامی یا میزبان جلسه شوم"
+  en:
+    title: "Why Tech Companies Sponsor TehPUG"
+    subtitle: "TehPUG brings together senior software engineers, data scientists, and tech leads in Tehran. Your sponsorship helps keep high-signal technical meetups affordable and open to everyone."
+    types_title: "Sponsorship Tiers"
+    types:
+      - title: "Venue Host"
+        desc: "Provide an auditorium or event space for 40–120 attendees with A/V and reliable Wi-Fi for ~2.5 hours on a weekday or Thursday evening."
+        icon: "building"
+      - title: "Catering Sponsor"
+        desc: "Cover coffee, tea, and refreshments for attendees during the networking break between talks."
+        icon: "coffee"
+      - title: "Financial & Recording Sponsor"
+        desc: "Support high-quality talk recording, live streaming, or core community infrastructure."
+        icon: "video"
+    benefits_title: "What Sponsors Receive"
+    benefits:
+      - "Logo, backlink, and sponsorship role featured on the TehPUG homepage, session page, and social channels"
+      - "Sponsors are acknowledged at the meetup. Depending on the support level, a booth or banner can be arranged outside the event hall."
+    community_note_title: "Hiring and job-seeking announcements are open to everyone"
+    community_note: "At each meetup, all attendees can briefly share that they are hiring or looking for work. This community announcement is open to everyone and is not reserved for sponsors."
+    cta: "I want to sponsor or host a meetup"
+
+sponsors_wall:
+  fa:
+    title: "حامیان و میزبانان گذشته"
+    subtitle: "مجموعه‌ها، شرکت‌ها و دانشگاه‌هایی که تا امروز میزبان یا حامی جلسات TehPUG بوده‌اند"
+  en:
+    title: "Past Sponsors & Hosts"
+    subtitle: "Companies, startups, and universities that have hosted or sponsored TehPUG sessions"
+
+recent:
+  fa:
+    title: "آخرین جلسات برگزارشده"
+    subtitle: "مروری بر ارائه‌ها و نشست‌های اخیر جامعهٔ پایتون تهران"
+    view_all: "مشاهدهٔ همهٔ جلسات"
+  en:
+    title: "Recent Sessions"
+    subtitle: "Highlights from recent Tehran Python User Group meetups"
+    view_all: "View Full Archive"
+
+archive:
+  fa:
+    title: "آرشیو کامل جلسات TehPUG"
+    subtitle: "فهرست کرونولوژیک تمام جلسات تهپاگ از سال ۱۳۹۲ تا امروز"
+    search_placeholder: "جست‌وجو بر اساس شماره، عنوان، ارائه‌دهنده یا مکان..."
+    filter_all: "همهٔ جلسات"
+    filter_tracks: "شاخه‌ها و کارگروه‌ها"
+    count_label: "جلسه"
+    no_results: "جلسه‌ای با این مشخصات یافت نشد."
+    session_label: "جلسهٔ"
+    speakers_label: "ارائه‌دهنده"
+  en:
+    title: "TehPUG Sessions Archive"
+    subtitle: "Chronological archive of Tehran Python User Group meetups from 2013 to present"
+    search_placeholder: "Search by session number, title, speaker, or venue..."
+    filter_all: "All Sessions"
+    filter_tracks: "Tracks & Workshops"
+    count_label: "sessions"
+    no_results: "No sessions match your search."
+    session_label: "Session"
+    speakers_label: "Speakers"
+
+session_page:
+  fa:
+    back_to_archive: "بازگشت به آرشیو جلسات"
+    date_label: "تاریخ برگزاری"
+    time_label: "ساعت"
+    venue_label: "محل برگزاری"
+    speakers_label: "ارائه‌دهندگان"
+    slides_label: "منابع و اسلایدها"
+    sponsors_label: "حامیان این جلسه"
+    no_sponsors_label: "این جلسه بدون حامی مالی مستقل یا به‌صورت جامعه‌محور برگزار شده است."
+    poster_alt: "پوستر نشست تهپاگ شمارهٔ"
+    register_cta: "ثبت‌نام در جلسه"
+    open_map: "مسیریابی روی نقشه"
+  en:
+    back_to_archive: "Back to Archive"
+    date_label: "Date"
+    time_label: "Time"
+    venue_label: "Venue"
+    speakers_label: "Speakers"
+    slides_label: "Slides & Resources"
+    sponsors_label: "Session Sponsors"
+    no_sponsors_label: "This session was hosted as a community-organized meetup."
+    poster_alt: "TehPUG session poster number"
+    register_cta: "Register Now"
+    open_map: "Open in Maps"
+
+organizers_page:
+  fa:
+    title: "برگزارکنندگان و مشاوران تهپاگ"
+    subtitle: "تداوم بیش از یک دهه فعالیت تهپاگ مدیون تلاش داوطلبانهٔ برگزارکنندگان فعلی و پیشین است."
+    current_title: "برگزارکنندگان فعلی"
+    current_desc: "تیم فعال هماهنگی جلسات، انتخاب ارائه‌ها، ارتباط با میزبانان و نگهداری زیرساخت."
+    past_title: "پیشکسوتان و مشاوران"
+    past_desc: "بسیاری از برگزارکنندگان پیشین همچنان در هستهٔ تهپاگ حضور دارند و به تیم مشاوره می‌دهند."
+    volunteer_title: "همکاری داوطلبانه با تهپاگ"
+    volunteer_text: "اگر دوست دارید برای کمک به تهپاگ و جامعهٔ آن وقت بگذارید، برای آشنایی با فرصت‌های همکاری داوطلبانه به ما ایمیل بزنید."
+    volunteer_cta: "ایمیل برای همکاری داوطلبانه"
+    edit_note: "آیا نامی جا افتاده یا نیاز به به‌روزرسانی لینک‌هاست؟ فایل organizers.yaml را در گیتهاب ویرایش کنید."
+  en:
+    title: "Organizers & Advisors"
+    subtitle: "Over a decade of TehPUG meetups has been made possible by the volunteer efforts of current and past organizers."
+    current_title: "Current Organizers"
+    current_desc: "Active team coordinating meetups, reviewing talk proposals, managing sponsorships, and maintaining infrastructure."
+    past_title: "Former Organizers & Advisors"
+    past_desc: "Many former organizers remain part of TehPUG's core and continue to advise the team."
+    volunteer_title: "Volunteer with TehPUG"
+    volunteer_text: "Interested in helping TehPUG and its community? Email us to learn about volunteering."
+    volunteer_cta: "Email us about volunteering"
+    edit_note: "Missing someone or want to update links? Submit a PR to organizers.yaml on GitHub."
+
+footer:
+  fa:
+    about_title: "دربارهٔ TehPUG"
+    about_text: "تهپاگ (گروه کاربران تهران) جامعه‌ای فنی، مستقل و غیرانتفاعی است که از سال ۱۳۹۲ با هدف اشتراک دانش، ترویج فرهنگ متن‌باز و ارتقای مهندسی نرم‌افزار در اکوسیستم پایتون فعالیت می‌کند."
+    community_title: "ارتباط و مشارکت"
+    github_label: "گیت‌هاب"
+    mailing_list_join_label: "عضویت در لیست پستی"
+    telegram_group_join_label: "عضویت در گروه تلگرام"
+    twitter_label: "ایکس (توییتر)"
+    linkedin_label: "لینکدین"
+    made_with: "ساخته‌شده با 💛 توسط گروه کاربران پایتون تهران - از جامعه، برای جامعه"
+  en:
+    about_title: "About TehPUG"
+    about_text: "Tehran Python User Group (TehPUG) is an independent, non-profit technical community founded in 2013 to share knowledge, promote open source, and advance Python software engineering in Tehran."
+    community_title: "Connect"
+    github_label: "GitHub"
+    mailing_list_join_label: "Join the mailing list"
+    telegram_group_join_label: "Join the Telegram group"
+    twitter_label: "X / Twitter"
+    linkedin_label: "LinkedIn"
+    made_with: "Made with 💛 by Tehran Python User Group — From the community, for the community"
+
+events_page:
+  fa:
+    title: "رویدادها و اخبار مهم اکوسیستم پایتون"
+    subtitle: "معرفی کنفرانس‌ها، همایش‌های ملی و بین‌المللی و رویدادهای ارزشمند جامعهٔ پایتون (مانند PyCon، PyDay و EuroPython)"
+    visit_site: "مشاهدهٔ وب‌سایت رویداد"
+    edit_note: "رویداد مهمی را پیشنهاد می‌کنید؟ فایل events.yaml را در گیتهاب ویرایش و Pull Request ارسال کنید."
+  en:
+    title: "Notable Python Events & Community News"
+    subtitle: "Curated highlights of major national and international Python conferences and community events (such as PyCon, PyDay, and EuroPython)"
+    visit_site: "Visit Event Website"
+    edit_note: "Want to suggest a notable Python event or CFP? Submit a PR to events.yaml on GitHub."
+
+mailing_list_page:
+  fa:
+    title: "لیست پستی تهپاگ"
+    subtitle: "فضایی برای هماهنگی نشست‌ها، مشارکت در جامعه و اشتراک پیوندهای مفید پایتون."
+    join_title: "عضویت در لیست پستی"
+    join_text: "در صفحهٔ Mailman نشانی ایمیل‌تان را وارد کنید و برای نهایی‌کردن عضویت، روی پیوندی که در ایمیل تأیید دریافت می‌کنید بزنید."
+    join_button: "رفتن به صفحهٔ عضویت"
+    intro_title: "لیست پستی چیست؟"
+    intro_text: "یک گروه ایمیلی است: پیام‌های ارسالی به نشانی لیست برای اعضا فرستاده می‌شود. برای همین، موضوع پیام‌ها باید به تهپاگ و جامعهٔ پایتون مربوط باشد."
+    quick_title: "خیلی طولانیه، نمی‌خوانم!"
+    quick_rules:
+      - "هماهنگی نشست‌ها، پیشنهاد و انتقاد سازنده و پیوندهای مفید پایتون برای این لیست مناسب‌اند."
+      - "آگهی شغلی فقط در صورت ارتباط با پایتون؛ برای پیگیری، خصوصی به فرستنده پیام بدهید."
+      - "برای هر پیام عنوان روشن و متن خوانا بنویسید؛ فارسی را با خط فارسی بنویسید یا پیام را به انگلیسی بنویسید."
+      - "به بحث‌های خارج از موضوع پاسخ همگانی ندهید؛ مورد را خصوصی به گردانندگان اطلاع دهید. تکرار تخلف ممکن است به محدودیت دسترسی منجر شود."
+    questions_title: "پرسش‌های برنامه‌نویسی"
+    questions_link_label: "پرسش‌هایتان را در گروه تلگرام تهپاگ مطرح کنید."
+    privacy_title: "حریم خصوصی"
+    privacy_text: "این لیست عمومی است و پیام‌های شما را اعضا می‌بینند. پاسخ‌دادن به پیام لیست، نشانی ایمیل شما را برای اعضا آشکار می‌کند. گردانندگان نشانی ایمیل را بیرون از لیست به اشتراک نمی‌گذارند."
+    source_note: "این راهنما خلاصه و بازنویسی‌شده از"
+    source_label: "راهنمای لیست پستی تهران‌لاگ"
+  en:
+    title: "TehPUG Mailing List"
+    subtitle: "A place for meetup coordination, community feedback, and useful Python links."
+    join_title: "Join the mailing list"
+    join_text: "Enter your email address on the Mailman page, then click the confirmation link in the email to complete your subscription."
+    join_button: "Go to the signup page"
+    intro_title: "What is a mailing list?"
+    intro_text: "It is a shared email group: messages sent to the list are delivered to its members. Please keep posts relevant to TehPUG and the Python community."
+    quick_title: "The short version"
+    quick_rules:
+      - "Meetup coordination, constructive feedback, and useful Python links belong on this list."
+      - "Job posts should be Python-related; contact the sender privately to follow up."
+      - "Use a clear subject and readable text. Write Persian in Persian script, or write in English."
+      - "Do not reply-all to off-topic threads; report them privately to the organizers. Repeated violations may lead to access restrictions."
+    questions_title: "Programming questions"
+    questions_link_label: "Ask your questions in the TehPUG Telegram group."
+    privacy_title: "Privacy"
+    privacy_text: "This is a public list, and members can read your posts. Replying to a list message reveals your email address to its members. The organizers do not share your address outside the list."
+    source_note: "This guide is a concise rewrite of the"
+    source_label: "TehranLUG mailing-list guide"

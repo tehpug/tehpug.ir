@@ -1,0 +1,71 @@
+# Notable Python conferences, national events, and community highlights.
+# Anyone in the team can add or update events via Pull Request.
+
+events:
+  - title:
+      fa: "PyDay Iran (روز پایتون ایران)"
+      en: "PyDay Iran"
+    category:
+      fa: "رویداد ملی"
+      en: "National Event"
+    date_label:
+      fa: "رویداد سالانه جامعه پایتون ایران"
+      en: "Annual Iranian Python Community Event"
+    location:
+      fa: "تهران / ایران"
+      en: "Tehran, Iran"
+    summary:
+      fa: "گردهمایی سالانهٔ برنامه‌نویسان، پژوهشگران و شرکت‌های فعال در اکوسیستم پایتون ایران با تمرکز بر ارائه‌های فنی، تجربه‌های صنعتی و شبکه‌سازی."
+      en: "Annual gathering of Python engineers, researchers, and tech companies across Iran featuring technical talks, industry case studies, and community networking."
+    url: "https://pyday.ir"
+
+  - title:
+      fa: "PyCon US (کنفرانس رسمی پایتون)"
+      en: "PyCon US"
+    category:
+      fa: "کنفرانس بین‌المللی"
+      en: "International Conference"
+    date_label:
+      fa: "سالانه (اردیبهشت / May)"
+      en: "Annual (May)"
+    location:
+      fa: "ایالات متحده / آنلاین"
+      en: "United States / Online Recordings"
+    summary:
+      fa: "بزرگ‌ترین کنفرانس سالانهٔ زبان پایتون با محوریت بنیاد نرم‌افزار پایتون (PSF) شامل ارائه‌های هستهٔ زبان، کارگاه‌ها و اسپرینت‌های متن‌باز؛ ویدئوهای تمام ارائه‌ها به‌صورت رایگان منتشر می‌شوند."
+      en: "The largest annual gathering for the Python community organized by the Python Software Foundation (PSF), featuring core language talks, tutorials, and open-source sprints with free talk recordings."
+    url: "https://us.pycon.org"
+
+  - title:
+      fa: "EuroPython"
+      en: "EuroPython"
+    category:
+      fa: "کنفرانس بین‌المللی"
+      en: "International Conference"
+    date_label:
+      fa: "سالانه (تیر / July)"
+      en: "Annual (July)"
+    location:
+      fa: "اروپا / استریم آنلاین"
+      en: "Europe / Remote Stream"
+    summary:
+      fa: "قدیمی‌ترین کنفرانس جامعه‌محور پایتون در اروپا با پوشش موضوعات مهندسی نرم‌افزار، علوم داده، هوش مصنوعی و زیرساخت وب."
+      en: "Europe's longest-running community-led Python conference covering software architecture, data science, AI, and web infrastructure."
+    url: "https://www.europython.eu"
+
+  - title:
+      fa: "DjangoCon Europe"
+      en: "DjangoCon Europe"
+    category:
+      fa: "کنفرانس تخصصی وب"
+      en: "Web & Django Conference"
+    date_label:
+      fa: "سالانه (بهار / Spring)"
+      en: "Annual (Spring)"
+    location:
+      fa: "اروپا"
+      en: "Europe"
+    summary:
+      fa: "کنفرانس سالانهٔ توسعه‌دهندگان جنگو و اکوسیستم وب پایتون (شامل Wagtail و DRF) با تمرکز بر معماری وب، امنیت و نگهداری پروژه‌های مقیاس‌پذیر."
+      en: "Annual conference for Django, Wagtail, and Python web developers focusing on web architecture, security, and scaling production systems."
+    url: "https://djangocon.eu"

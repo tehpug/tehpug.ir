@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="bg-slate-950 text-white py-12 border-b border-slate-800">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">{{ mailing_list_page.title }}</h1>
+    <p class="text-slate-300 text-sm sm:text-base max-w-3xl leading-relaxed">{{ mailing_list_page.subtitle }}</p>
+  </div>
+</section>
+
+<section class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+  <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-5 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+    <div class="max-w-xl">
+      <h2 class="text-lg font-extrabold text-slate-900">{{ mailing_list_page.join_title }}</h2>
+      <p class="mt-1 text-sm leading-relaxed text-slate-600">{{ mailing_list_page.join_text }}</p>
+    </div>
+    <a href="{{ site.mailing_list_url }}" target="_blank" rel="noopener"
+       class="inline-flex shrink-0 items-center justify-center rounded-xl bg-python-blue px-5 py-3 text-sm font-bold text-white transition hover:bg-python-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-python-blue">
+      {{ mailing_list_page.join_button }}
+    </a>
+  </section>
+
+  <article class="mt-10 sm:mt-12">
+    <section>
+      <h2 class="text-2xl font-extrabold text-slate-900">{{ mailing_list_page.quick_title }}</h2>
+      <h3 class="mt-5 text-lg font-bold text-slate-800">{{ mailing_list_page.intro_title }}</h3>
+      <p class="mt-2 text-sm sm:text-base leading-7 text-slate-700">{{ mailing_list_page.intro_text }}</p>
+
+      <ul class="mt-5 space-y-3 ps-5 list-disc text-sm sm:text-base leading-7 text-slate-700">
+        {% for rule in mailing_list_page.quick_rules %}
+        <li>{{ rule }}</li>
+        {% endfor %}
+      </ul>
+
+      <div class="mt-6 rounded-xl bg-slate-100 p-4 sm:p-5">
+        <h3 class="font-bold text-slate-900">{{ mailing_list_page.questions_title }}</h3>
+        <p class="mt-1 text-sm leading-relaxed text-slate-700">
+          <a href="{{ site.telegram_group_url }}" target="_blank" rel="noopener" class="font-semibold text-python-blue hover:underline">{{ mailing_list_page.questions_link_label }}</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-9 border-t border-slate-200 pt-7">
+      <h2 class="text-xl font-extrabold text-slate-900">{{ mailing_list_page.privacy_title }}</h2>
+      <p class="mt-2 text-sm sm:text-base leading-7 text-slate-700">{{ mailing_list_page.privacy_text }}</p>
+    </section>
+
+    <p class="mt-8 text-xs leading-relaxed text-slate-500">
+      {{ mailing_list_page.source_note }}
+      <a href="{{ site.tehlug_list_guide_url }}" target="_blank" rel="noopener" class="font-semibold text-python-blue hover:underline">{{ mailing_list_page.source_label }}</a>.
+    </p>
+  </article>
+</section>
+{% endblock %}

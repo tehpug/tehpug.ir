@@ -1,0 +1,13 @@
+[project]
+name = "tehpug-site"
+version = "0.1.0"
+description = "Bilingual (Persian & English) static website generator for TehPUG (Tehran Python User Group)"
+requires-python = ">=3.11"
+dependencies = [
+    "Jinja2>=3.1.2",
+    "PyYAML>=6.0.1",
+    "Markdown>=3.5.0",
+]
+
+[tool.uv]
+package = false

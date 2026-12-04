@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none">
+  <rect width="48" height="48" rx="10" fill="#1E293B"/>
+  <path d="M19 16l-6 8 6 8M29 16l6 8-6 8" stroke="#3776AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="30" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Codano</text>
+</svg>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}" dir="{{ 'rtl' if lang == 'fa' else 'ltr' }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page_title }} | {{ site.short_name[lang] }}</title>
+  <meta name="description" content="{{ site.tagline[lang] }}" />
+  <link rel="icon" type="image/png" href="{{ root_prefix }}assets/images/tehpug-logo.png" />
+
+  {% if lang == 'fa' %}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  {% else %}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  {% endif %}
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            slate: {
+              50: '#f4f8fb',
+              100: '#e8f0f5',
+              200: '#d2e0ea',
+              300: '#c6d7e3',
+              400: '#8faec3',
+              500: '#5f7386',
+              600: '#55748d',
+              700: '#3e5e78',
+              800: '#2d4d69',
+              900: '#24445f',
+              950: '#1e415e',
+            },
+            python: {
+              blue: '#3776AB',
+              dark: '#2B5B84',
+              gold: '#FFD43B',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="{{ root_prefix }}assets/css/custom.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased flex flex-col min-h-screen">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-slate-950/95 backdrop-blur border-b border-slate-800 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="{{ lang_root }}index.html" class="flex items-center gap-3 group">
+        <span class="bg-white rounded-xl p-1 shadow-sm flex items-center justify-center w-10 h-10 overflow-hidden">
+          <img src="{{ root_prefix }}assets/images/tehpug-logo.png" alt="TehPUG Logo" class="w-8 h-8 object-contain" />
+        </span>
+        <div class="flex flex-col">
+          <span class="font-extrabold tracking-tight text-base sm:text-lg leading-tight group-hover:text-python-gold transition">
+            TehPUG
+          </span>
+          <span class="text-[9px] sm:text-[11px] text-slate-400 leading-tight">
+            {{ site.brand_subtitle[lang] }}
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-200">
+        <a href="{{ lang_root }}index.html#upcoming" class="hover:text-python-gold transition">{{ site.nav[lang].upcoming }}</a>
+        <a href="{{ lang_root }}archive.html" class="hover:text-python-gold transition">{{ site.nav[lang].archive }}</a>
+        <a href="{{ lang_root }}events.html" class="hover:text-python-gold transition">{{ site.nav[lang].events }}</a>
+        <a href="{{ lang_root }}index.html#sponsor" class="hover:text-python-gold transition">{{ site.nav[lang].sponsor }}</a>
+        <a href="{{ lang_root }}organizers.html" class="hover:text-python-gold transition">{{ site.nav[lang].organizers }}</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="{{ alt_url }}"
+           class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-python-gold transition ltr-isolate"
+           title="{{ 'Switch to English' if lang == 'fa' else 'تغییر به فارسی' }}">
+          <span>{{ site.nav[lang].switch_lang }}</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Menu"
+                class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-900 px-4 py-3 space-y-2 text-sm">
+      <a href="{{ lang_root }}index.html#upcoming" class="block py-1.5 text-slate-200 hover:text-python-gold">{{ site.nav[lang].upcoming }}</a>
+      <a href="{{ lang_root }}archive.html" class="block py-1.5 text-slate-200 hover:text-python-gold">{{ site.nav[lang].archive }}</a>
+      <a href="{{ lang_root }}events.html" class="block py-1.5 text-slate-200 hover:text-python-gold">{{ site.nav[lang].events }}</a>
+      <a href="{{ lang_root }}index.html#sponsor" class="block py-1.5 text-slate-200 hover:text-python-gold">{{ site.nav[lang].sponsor }}</a>
+      <a href="{{ lang_root }}organizers.html" class="block py-1.5 text-slate-200 hover:text-python-gold">{{ site.nav[lang].organizers }}</a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <span class="bg-white rounded-xl p-1 w-9 h-9 flex items-center justify-center">
+            <img src="{{ root_prefix }}assets/images/tehpug-logo.png" alt="TehPUG" class="w-7 h-7 object-contain" />
+          </span>
+          <span class="font-bold text-white text-lg">TehPUG</span>
+        </div>
+        <p class="text-sm text-slate-400 leading-relaxed">{{ site.footer[lang].about_text }}</p>
+      </div>
+
+      <div class="md:text-left">
+        <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">{{ site.footer[lang].community_title }}</h3>
+        <ul class="mb-5 space-y-3 text-sm">
+          <li>
+            <a href="{{ lang_root }}mailing-list.html"
+               class="inline-flex items-center gap-2 font-semibold text-slate-200 transition hover:text-python-gold">
+              {{ site.footer[lang].mailing_list_join_label }}
+            </a>
+          </li>
+          <li>
+            <a href="{{ site.telegram_group_url }}" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 font-semibold text-slate-200 transition hover:text-python-gold">
+              {{ site.footer[lang].telegram_group_join_label }}
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+        </ul>
+        <ul class="flex flex-wrap gap-3 md:justify-end">
+          <li>
+            <a href="{{ site.github_url }}" target="_blank" rel="noopener" aria-label="{{ site.footer[lang].github_label }}" title="{{ site.footer[lang].github_label }}"
+               class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-700 text-slate-300 transition hover:border-python-blue hover:bg-slate-800 hover:text-python-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-python-gold">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8 8-4 4 4 4m8-8 4 4-4 4m-2-11-4 14"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="{{ site.twitter_url }}" target="_blank" rel="noopener" aria-label="{{ site.footer[lang].twitter_label }}" title="{{ site.footer[lang].twitter_label }}"
+               class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-700 text-slate-300 transition hover:border-python-blue hover:bg-slate-800 hover:text-python-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-python-gold">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 4 14 16M19 4 5 20"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="{{ site.linkedin_url }}" target="_blank" rel="noopener" aria-label="{{ site.footer[lang].linkedin_label }}" title="{{ site.footer[lang].linkedin_label }}"
+               class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-700 text-slate-300 transition hover:border-python-blue hover:bg-slate-800 hover:text-python-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-python-gold">
+              <span class="text-sm font-bold" aria-hidden="true">in</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-900 py-5 text-center text-xs text-slate-300 px-4">
+      {{ site.footer[lang].made_with }}
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+      }
+    })();
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
