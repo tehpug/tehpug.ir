@@ -3,14 +3,15 @@
 
 current:
   - name:
-      fa: "فاطمه ت"
-      en: "Fatemeh T."
+      fa: "فاطمه تراشی"
+      en: "Fatemeh Tarashi"
     role:
-      fa: ""
-      en: ""
+      fa: "Research Software Engineer"
+      en: "Research Software Engineer"
     tenure:
       fa: "۱۳۹۲ تاکنون"
       en: "2013 – Present"
+    github: "https://github.com/FatemehTarashi"
     linkedin: ""
 
   - name:

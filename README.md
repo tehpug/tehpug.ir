@@ -81,7 +81,7 @@ content:
 
 ### Organizers
 
-Edit `organizers.yaml` and add a person under either `current:` or `past:`. Keep names, roles, and tenure bilingual; profile links are optional. If a date or role is unknown, leave it empty instead of guessing:
+Edit `organizers.yaml` and add a person under either `current:` or `past:`. Keep names, roles, and tenure bilingual. If a date or role is unknown, leave it empty instead of guessing. Every card uses `assets/images/organizer-placeholder.png` by default. To add or replace a person's photo, put their square image under `assets/images/organizers/` and set `image` to its path:
 
 ```yaml
   - name:
@@ -93,7 +93,7 @@ Edit `organizers.yaml` and add a person under either `current:` or `past:`. Keep
     tenure:
       fa: ""
       en: ""
-    github: "https://github.com/username"  # optional
+    image: "assets/images/organizers/organizer-name.jpg"  # optional; omit to use the default avatar
     linkedin: ""  # optional
 ```
 
