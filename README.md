@@ -1,4 +1,4 @@
-# TehPUG Official Website (تهپاگ، گروه کاربران تهران)
+# TehPUG Official Website
 
 Bilingual (**Persian `/fa/`** & **English `/en/`**) static website for **TehPUG (Tehran Python User Group)**, built with a lightweight Python 3.11+ generator (`build.py`) and hosted for free on **GitHub Pages**.
 
