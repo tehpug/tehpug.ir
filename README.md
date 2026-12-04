@@ -149,9 +149,8 @@ Commit the changes and open a Pull Request to `main`. Review the generated pages
 
 ---
 
-## Free GitHub Pages + Custom Domain Setup
+## Free GitHub Pages + Custom Domain
 
-1. In your GitHub repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-2. Set your domain in `CNAME` (currently `tehpug.ir`).
-3. At your DNS provider, point your domain to GitHub Pages (`A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, or a `CNAME` record for `www` pointing to `<org>.github.io`).
-4. Enable **Enforce HTTPS** in GitHub Pages settings once DNS propagates.
+For the default free GitHub Pages address, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**, leave **Custom domain** empty, and keep `CNAME` absent. For this repository, the site is available under `https://tehpug.github.io/tehpug.ir/` (with the Persian and English pages at `/fa/` and `/en/`).
+
+To switch to `tehpug.ir` later, add a `CNAME` file containing only `tehpug.ir`, set the same value under **Custom domain**, and point the domain's DNS to GitHub Pages (`A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`; optionally point `www` with a `CNAME` to `<org>.github.io`). Enable **Enforce HTTPS** after GitHub verifies the DNS records.
